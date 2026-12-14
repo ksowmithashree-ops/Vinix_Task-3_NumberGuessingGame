@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Number Guessing Game",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/number_guessing_game.py",
+      "console": "integratedTerminal"
+    }
+  ]
+}
